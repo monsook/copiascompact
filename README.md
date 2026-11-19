@@ -27,6 +27,8 @@ Este diretório contém os esqueletos e clones de alta fidelidade brutos extraí
 | `shadcnblocks-admin-vercel-app` | https://shadcnblocks-admin.vercel.app/ | Next.js + Tailwind + Shadcn UI | ✅ Extraído (36+ telas) | **Referência Enterprise: Chat AI, Tools/Plugins, Billing, Settings, CRM e Projetos** |
 | `shadcnuikit-dashboards` | https://shadcnuikit.com/dashboard/default | React / TypeScript + Tailwind | ✅ Pacote Completo | **5 Dashboards (Classic, Sales, CRM, AI Analytics, Kanban, Chat) + UI Primitives** |
 | `reactbitspremium` | https://reactbits.dev/ | React + Framer Motion + Tailwind | ✅ 87 Componentes | **Chat AI (PromptBar, ThoughtLine), Billing Sliders, Microinterações, Bento Grids** |
+| `reactbitspremium-appui` | https://pro.reactbits.dev/docs/app-ui | React + Tailwind v4 + Motion (Default + Sorbet) | ✅ 300 Blocos (38 categorias) | **App UI Completo: AI Chat, Agent Activity, Tool Calls, Approvals, Dashboards, Data Tables, Auth, Billing, Kanban, Wizards (`index.html` Playground + JSX + Sorbet)** |
+| `21st-dev` | https://21st.dev/community/components | React + Tailwind v4 + Framer Motion / Three.js | ✅ 60+ Componentes (15 categorias) | **Curadoria 21st.dev: Hero, Shaders WebGL, Backgrounds, Bento, Cards, Buttons, Navbars, Docks, Pricing, AI, Dashboards, Kinetic Text, Carousels, Forms, Footers + `draggable-widget-grid` (`index.html` Playground + JSX + DNA v3.0)** |
 | `enterprise-ai-components` | Studio DNA Synthesized Vault | React (TSX) + GenUI Schemas | ✅ 8 Arquétipos | **ApprovalGate, ConversationalShell, ToolCallDisclosure, ExecutionTimeline, Widgets** |
 
 ---
