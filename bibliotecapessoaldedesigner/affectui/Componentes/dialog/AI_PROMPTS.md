@@ -1,0 +1,1 @@
+﻿# CATÃLOGO DE PROMPTS CONTROLADOS (5 VETORES) Gerado automaticamente em: 20/12/2026 Origem: ACERVO PESSOAL /components/dialog --- ## ðŸŽ¯ Metodologia dos 5 Vetores Aplicada Cada prompt abaixo foi computado a partir das dimensÃµes reais, perfil de luminÃ¢ncia e papel estrutural no DOM. --- ## ðŸ–¼ï¸ Prompts Prontos para GeraÃ§Ã£o de Assets 
